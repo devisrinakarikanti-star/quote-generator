@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quote Generator</title>
+</head>
+<body>
+    <h1>Quote Generator</h1>
+
+    <h3>Latest Quote</h3>
+    <p>"{{ quote }}"</p>
+    <p><b>- {{ author }}</b></p>
+
+    <a href="/">Generate New Quote</a>
+
+    <hr>
+
+    <h2>Quote History</h2>
+
+    {% for item in history %}
+        <p>"{{ item[1] }}" - <b>{{ item[2] }}</b></p>
+    {% endfor %}
+</body>
+</html>
